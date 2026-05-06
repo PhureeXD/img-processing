@@ -1,0 +1,17 @@
+# Student 1 — Preprocessing & Filtering
+# Versions pinned loose enough to match current Colab (Python 3.10/3.11, T4)
+
+numpy>=1.24
+opencv-python>=4.8
+matplotlib>=3.7
+Pillow>=10.0
+scikit-image>=0.21
+torch>=2.1
+torchvision>=0.16
+
+# Used by other students' notebooks — harmless to install with Student 1
+# so the whole project can be set up with a single `pip install -r`.
+timm>=0.9
+ultralytics>=8.1
+grad-cam>=1.5
+scikit-learn>=1.3

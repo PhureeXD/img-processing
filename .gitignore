@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.codex_tmp/
+.cursor/
+
+# Local data, model weights, and generated outputs can be very large.
+data/
+datasets/
+models/
+results/
